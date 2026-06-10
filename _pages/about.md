@@ -21,7 +21,7 @@ I try to apply these habits of careful analysis, attention to detail, and ethica
 - **University:** University of Central Florida (UCF) - Graduate B.S. in Information Technology
 - M.S. Cybersecurity & Privacy Technical Track (accepted) — University of Central Florida & M.S. Cybersecurity Information Security Track (accepted) — Georgia Tech  (Spring 2027)
 - **Specialization:** Networks and Cybersecurity
-- **Future Plans:** I plan to pursue a Master’s degree in Cybersecurity after completing my undergraduate studies.
+- **Future Plans:** Enrolled in MS cybersecurity at the University of Central Florida.
 - **Certifications:** [![CompTIA Security+](https://img.shields.io/badge/CompTIA-Security%2B-red)](https://www.credly.com/users/william-romero.9412f593/badges#credly) | [![AWS Cloud Security Foundations](https://img.shields.io/badge/AWS-Cloud%20Foundations-blue)](https://www.credly.com/users/william-romero.9412f593/badges#credly) | [![TestOut IT Fundamentals Pro](https://img.shields.io/badge/TestOut-IT%20Fundamentals%20Pro-yellow)](https://certification.testout.com/managecert?certificateID=6-1C6-VPU5M2) | [![AWS Cloud Foundations](https://img.shields.io/badge/AWS-Cloud%20Foundations-blue)](https://www.credly.com/users/william-romero.9412f593/badges#credly) |  
 ## Technical Skills
 
