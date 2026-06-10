@@ -11,8 +11,8 @@ main:
   - title: "Coding"
     url: "/coding/"
   
-  - title: "Resume"
-    url: "https://williamromero11.github.io/files/Resume.pdf"
+  #- title: "Resume"
+  # url: "https://williamromero11.github.io/files/Resume.pdf"
 
   - title: "Useful" 
     url: "/useful/"
