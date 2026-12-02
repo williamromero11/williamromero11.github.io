@@ -18,10 +18,10 @@ Outside of academics, I enjoy strategy driven games such as Elden Ring, The Witc
 I try to apply these habits of careful analysis, attention to detail, and ethical thinking to my academic and technical work.
 
 ### 🎓 Education Journey
-- **University:** University of Central Florida (UCF) - Graduate B.S. in Information Technology
+- **University:** University of Central Florida (UCF) - 2026 Graduate B.S. in Information Technology
 - M.S. Cybersecurity & Privacy Technical Track (accepted) — University of Central Florida & M.S. Cybersecurity Information Security Track (accepted) — Georgia Tech  (Spring 2027)
 - **Specialization:** Networks and Cybersecurity
-- **Future Plans:** Enrolled in MS cybersecurity at the University of Central Florida.
+- **Future Plans:** Enrolled in MS cybersecurity at the University of Central Florida (Spring 2027).
 - **Certifications:** [![CompTIA Security+](https://img.shields.io/badge/CompTIA-Security%2B-red)](https://www.credly.com/users/william-romero.9412f593/badges#credly) | [![CompTIA Network+](https://img.shields.io/badge/CompTIA-Network%2B-red)] | [![AWS Cloud Security Foundations](https://img.shields.io/badge/AWS-Cloud%20Foundations-blue)](https://www.credly.com/users/william-romero.9412f593/badges#credly) | [![TestOut IT Fundamentals Pro](https://img.shields.io/badge/TestOut-IT%20Fundamentals%20Pro-yellow)](https://certification.testout.com/managecert?certificateID=6-1C6-VPU5M2) | [![AWS Cloud Foundations](https://img.shields.io/badge/AWS-Cloud%20Foundations-blue)](https://www.credly.com/users/william-romero.9412f593/badges#credly) |  
 ## Technical Skills
 
