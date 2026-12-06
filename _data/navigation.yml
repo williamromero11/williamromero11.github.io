@@ -9,25 +9,25 @@
 
 main:
   - title: "Coding"
-    url: "/coding/"
+  - url: "/coding/"
   
-  #- title: "Resume"
-  # url: "https://williamromero11.github.io/files/Resume.pdf"
+  - title: "Resume"
+  - url: "https://williamromero11.github.io/files/Resume.pdf"
 
   - title: "Useful" 
-    url: "/useful/"
+  - url: "/useful/"
     
   - title: "PC Specs"
-    url: "/specs/"    
+  - url: "/specs/"    
   
   - title: "Ideas"
-    url: "/ideas/"
+  - url: "/ideas/"
 
   - title: "Pokemon"
-    url: "/Pokemon/"
+  - url: "/Pokemon/"
   
   - title: "Networking" 
-    url: "/networking/"
+  - url: "/networking/"
   
   # title: "Positioning & Layout"
   # url: "/PL/"
