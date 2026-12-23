@@ -466,6 +466,7 @@ layout: page
   crossorigin=""
 ></script>
 
+<script src="{{ "/assets/js/useful-map.js" | relative_url }}"></script>
 <script>
 document.addEventListener("DOMContentLoaded", () => {
   const statusEl = document.getElementById("ipStatus");
@@ -587,7 +588,7 @@ document.addEventListener("DOMContentLoaded", () => {
     actions.style.display = "flex";
   }
 
-  function renderMap(lat, lon, popupHtml, captionText) {
+  function renderMap(lat, lon, popupContent, captionText) {
     if (typeof L === "undefined") {
       mapCaptionEl.textContent = "Leaflet failed to load, so the map is unavailable.";
       return;
@@ -605,7 +606,7 @@ document.addEventListener("DOMContentLoaded", () => {
     }).addTo(mapInstance);
 
     L.marker([lat, lon]).addTo(mapInstance)
-      .bindPopup(popupHtml)
+      .bindPopup(popupContent)
       .openPopup();
 
     mapCaptionEl.textContent = captionText;
@@ -689,12 +690,11 @@ document.addEventListener("DOMContentLoaded", () => {
 
       const lat = Number(data.latitude);
       const lon = Number(data.longitude);
-
-      if (!Number.isNaN(lat) && !Number.isNaN(lon)) {
+      if (hasValidCoordinates(data.latitude, data.longitude)) {
         renderMap(
           lat,
           lon,
-          `<strong>${data.city || "Unknown city"}</strong><br>${data.region || ""} ${data.country_name || ""}<br>IP: ${data.ip || "N/A"}`,
+          createMapPopup(data, document),
           `Approximate location based on IP geolocation: ${data.city || "Unknown city"}, ${data.region || ""}, ${data.country_name || ""}.`
         );
       } else {
